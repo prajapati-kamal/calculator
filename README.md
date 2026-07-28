@@ -1,35 +1,57 @@
-# Simple Calculator
+# 🧮 Simple Calculator
 
-A simple command-line calculator built in Python. It supports addition, subtraction, multiplication, and division, and keeps running until you choose to quit.
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
+![License](https://img.shields.io/badge/License-Free-yellow)
 
-## Features
+A fun, simple command-line calculator built in Python 🐍
+Supports addition ➕, subtraction ➖, multiplication ✖️, and division ➗ — and keeps running until you say quit!
 
-- Basic arithmetic: addition, subtraction, multiplication, division
-- Menu-driven interface
-- Handles division by zero safely
-- Quit anytime by typing `q`
+---
 
-## How to Run
+## ✨ Features
 
-Make sure you have Python installed, then run:
+- ➕ Addition
+- ➖ Subtraction
+- ✖️ Multiplication
+- ➗ Division (with safe divide-by-zero handling)
+- 🔁 Keeps running until you quit
+- 🚪 Quit anytime by typing `q`
+
+---
+
+## 🚀 How to Run
+
+Make sure Python is installed, then run:
 
 ```bash
 python simple_project_calculetar.py
 ```
 
-## Usage
+---
 
-1. Enter the first number (or `q` to quit)
-2. Enter the second number (or `q` to quit)
-3. Choose an operation from the menu:
-   - `1` — Addition
-   - `2` — Subtraction
-   - `3` — Multiplication
-   - `4` — Division
-4. View the result
-5. Repeat, or type `q` at any prompt to exit
+## 🕹️ Usage
 
-## Example
+| Step | Action |
+|------|--------|
+| 1️⃣ | Enter the first number (or `q` to quit) |
+| 2️⃣ | Enter the second number (or `q` to quit) |
+| 3️⃣ | Choose an operation from the menu |
+| 4️⃣ | View your result 🎉 |
+| 5️⃣ | Repeat, or type `q` to exit |
+
+### 📋 Menu Options
+
+| Choice | Operation |
+|--------|-----------|
+| `1` | ➕ Addition |
+| `2` | ➖ Subtraction |
+| `3` | ✖️ Multiplication |
+| `4` | ➗ Division |
+
+---
+
+## 💻 Example
 
 ```
 ----------- Welcome to Simple Calculator ------------
@@ -46,6 +68,20 @@ Enter your choice or the command 'q' to quit: 1
 Result: 15
 ```
 
-## License
+---
 
-Free to use and modify.
+## 🛠️ Tech Stack
+
+- 🐍 Python 3
+
+---
+
+## 📄 License
+
+Free to use and modify. Enjoy! 😄
+
+---
+
+<div align="center">
+Made with ❤️ and Python
+</div>
